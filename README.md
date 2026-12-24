@@ -129,11 +129,12 @@ Postman and Open Collection request collections.
 - [Reflektive Real-time Feedback (v1) Real-time Feedback (v1) Reports API](https://apis.io/collections/reflektive/open-reflektive-reports-api/)
 - [Reflektive Real-time Feedback (v1) Real-time Feedback (v1) Tasks API](https://apis.io/collections/reflektive/open-reflektive-tasks-api/)
 
-#### Governance rules (1)
+#### Governance rules (2)
 
 Spectral rulesets for the provider's contracts.
 
 - [Reflektive — jsonschema rules](https://apis.io/rules/reflektive/reflektive-jsonschema-spectral-rules/)
+- [Reflektive API Rules](https://apis.io/rules/reflektive/reflektive-rules/)
 
 #### Security (3)
 
@@ -168,23 +169,28 @@ Links to the company's own pages. This repository publishes no copy of their spe
 - [Website](https://www.reflektive.com/)
 - [Documentation](https://support.reflektive.com/hc/en-us/articles/19691532062483-Technical-API-Documentation)
 - [Pricing](https://www.capterra.com/p/158192/Reflektive/)
+- [Support](https://support.reflektive.com)
 - [Blog](https://www.peoplefluent.com/blog/)
+- [Security](https://www.reflektive.com/security/)
+- [Compliance](https://ltgplc.com/trust-center/)
+- [Terms of service](https://www.peoplefluent.com:443/terms-and-conditions/)
+- [Privacy policy](https://www.reflektive.com/privacy-policy/)
 - [Status](https://support.reflektive.com/)
 
 ## API Evangelist rating
 
-**Kin Score 39.2** — thin · rubric 0.24.0 · scored 2026-10-17
+**Kin Score 39.6** — developing · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
 | Discoverability | 66.1 |
-| Contract quality | 67.2 |
+| Contract quality | 73.1 |
 | Contract governance | 23.5 |
-| Operational transparency | 28.9 |
-| Developer ergonomics | 23.8 |
-| Access clarity | 23.7 |
+| Operational transparency | 26.2 |
+| Developer ergonomics | 25.0 |
+| Access clarity | 23.4 |
 
-**Agent readiness 22.9** — agent-aware
+**Agent readiness 30.5** — agent-ready
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -194,7 +200,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | MCP Server | — |
 | Auth Clarity | bearer (partial credit) |
 | Idempotency | — |
-| Error Semantics | — |
+| Error Semantics | verified |
 | OpenAPI Examples | verified |
 | Rate Limit Signal | derived (partial credit) |
 | Event Surface Described | — |
@@ -207,8 +213,15 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Protected Resource Metadata | — |
 | Dynamic Client Registration | — |
 | Agentic Commerce | — |
+| Pagination Ratio | paginated |
+| Operation Distinctiveness | na |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
-**Regulatory alignment 21.6** — Employment & Payroll
+**Regulatory alignment 15.7** — Employment & Payroll
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/reflektive/](https://apis.io/providers/reflektive/).
 
